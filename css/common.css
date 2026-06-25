@@ -15,9 +15,19 @@ body {
   background-color: #ffffff;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
 ul {
   margin: 0;
-  padding: 0;
+  padding-left: 0;
   list-style: none;
 }
 
@@ -36,6 +46,34 @@ img {
   height: auto;
 }
 
+/* Допоміжний контейнер: центрує та обмежує контент по ширині */
+.container {
+  max-width: 1158px;
+  margin: 0 auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Спільні вертикальні відступи секцій */
+.section {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+/* Приховування заголовка візуально, лишаючи його для скрінрідерів */
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  margin: -1px;
+}
+
 /* Логотип (спільний для хедера й футера) */
 .logo {
   font-family: 'Raleway', sans-serif;
@@ -52,6 +90,7 @@ img {
 
 /* Заголовок секції (Our Team, Our Portfolio) */
 .section-title {
+  margin-bottom: 72px;
   font-size: 36px;
   line-height: 1.11;
   letter-spacing: 0.02em;
